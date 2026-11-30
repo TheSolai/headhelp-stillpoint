@@ -1,0 +1,30 @@
+# macOS / Swift
+.DS_Store
+.build/
+build/
+.swiftpm/
+Package.resolved
+*.xcodeproj
+*.xcworkspace
+DerivedData/
+
+# Swift Package Manager
+Package.resolved
+
+# Generated marketing assets (regenerate with Scripts/capture-screenshots.sh)
+screenshots/*.tmp
+
+# Local secrets and machine-specific configuration
+.env
+.env.local
+*.local.swift
+
+# Signing
+*.mobileprovision
+*.p12
+*.cer
+*.der
+
+# Compiled binaries
+*.o
+*.dSYM/

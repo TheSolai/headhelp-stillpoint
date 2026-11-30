@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stillpoint — a private mental-health workbook studio for macOS</title>
+<meta name="description" content="Stillpoint is a native macOS app for the work between therapy appointments. Evidence-based courses, an encrypted journal, a writing studio, and an AI companion that answers from your own books — on your own hardware.">
+<meta property="og:title" content="Stillpoint — a private mental-health workbook studio for macOS">
+<meta property="og:description" content="Courses, an encrypted journal, a writing studio and an on-device AI companion. Nothing leaves your Mac.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thesolai.github.io/headhelp-stillpoint/">
+<meta property="og:image" content="https://thesolai.github.io/headhelp-stillpoint/media/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="brand-text">Stillpoint</span>
+  </a>
+  <nav class="nav-links">
+    <a href="#features">Features</a>
+    <a href="#privacy">Privacy</a>
+    <a href="#screens">Screens</a>
+    <a href="#build">Build</a>
+    <a href="#support">Support</a>
+    <a href="https://github.com/TheSolAI/headhelp-stillpoint" class="nav-cta">GitHub</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- ───────────────────────── hero ───────────────────────── -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow"><span class="pulse"></span> v1.0 · MIT licensed · macOS 26+</p>
+      <h1>A mental-health workbook studio<br><em>that never leaves your Mac.</em></h1>
+      <p class="lede">
+        Most apps that hold your darkest thoughts send them somewhere else. Stillpoint keeps
+        everything on your machine — encrypted, indexed locally, and answered by an AI that
+        runs on your own hardware.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#build">Build it yourself</a>
+        <a class="btn btn-ghost" href="#watch">Watch the film</a>
+        <a class="btn btn-ghost" href="https://github.com/TheSolAI/headhelp-stillpoint">Source code</a>
+      </div>
+      <ul class="hero-facts">
+        <li><strong>10</strong> courses</li>
+        <li><strong>45</strong> guided modules</li>
+        <li><strong>12</strong> writing templates</li>
+        <li><strong>0</strong> bytes uploaded</li>
+      </ul>
+    </div>
+    <div class="hero-shot">
+      <img src="media/01-today-dashboard.png" alt="The Stillpoint Today dashboard, showing the next course module, a mood check-in, practice minutes and personalised recommendations.">
+    </div>
+  </section>
+
+  <!-- ───────────────────────── problem ───────────────────────── -->
+  <section class="band band-quiet">
+    <div class="band-inner">
+      <p class="kicker">The problem</p>
+      <h2>You type the worst thing that happened this year into a box, and it travels to a cluster.</h2>
+      <p class="body-wide">
+        It gets logged. It gets retained under a policy you have never read. It is one subpoena
+        away from a legal hold. Most mental-health apps treat your private material as the product
+        — the thing that makes the business work.
+      </p>
+      <p class="body-wide">
+        Stillpoint takes the opposite position. <strong>Your vault never leaves your Mac.</strong>
+        Not "we don't sell it" — it is never transmitted. The only place your journal is decrypted
+        is in memory on your own machine.
+      </p>
+      <p class="body-wide dim">
+        That constraint is not a limitation bolted on afterwards. It decided the architecture:
+        on-device AI, local embeddings, an on-disk index, and backups you carry yourself.
+      </p>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── video ───────────────────────── -->
+  <section class="band" id="watch">
+    <div class="band-inner">
+      <p class="kicker">Watch</p>
+      <h2 class="center">Ninety seconds inside the app.</h2>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="media/poster.png">
+          <source src="media/stillpoint-promo.mp4" type="video/mp4">
+          Your browser cannot play this video.
+          <a href="media/stillpoint-promo.mp4">Download the MP4 instead.</a>
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── features ───────────────────────── -->
+  <section class="band band-quiet" id="features">
+    <div class="band-inner">
+      <p class="kicker">What is inside</p>
+      <h2 class="center">Ten frameworks, and the tools to actually work through them.</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◐</div>
+          <h3>10 courses · 45 modules</h3>
+          <p>CBT, somatic therapy, trauma-informed stabilisation, complex PTSD, mindfulness and
+          self-compassion, art therapy, DBT distress tolerance, ACT, trauma-informed sleep therapy
+          and creative writing — about twelve hours of material, built in.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✎</div>
+          <h3>Encrypted journal</h3>
+          <p>Native rich-text editing with headings, lists and emphasis. Mood tracking, somatic
+          emotion chips, <code>#tags</code>, and rotating reflection prompts — all sealed with
+          AES-256-GCM before they touch the disk.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">❯</div>
+          <h3>Guided writing studio</h3>
+          <p>Twelve clinical writing templates and six creative forms. <em>Your Story, Safely Told</em>,
+          <em>Letter to Your Younger Self</em>, <em>Values Compass</em>, <em>Compassionate Letter</em> —
+          with milestone tracking and a distress check between prompts.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">▤</div>
+          <h3>Reading room</h3>
+          <p>Read any PDF, EPUB or text document chapter by chapter. Five semantic highlight
+          colours, personal notes, in-book semantic search, one-click chapter explanations, and a
+          private chat scoped to that single book.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>Grounded companion</h3>
+          <p>Ask a question, get an answer that cites the passage it came from. Deterministic
+          crisis detection, rolling context compaction, and one-click regulation practices.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◇</div>
+          <h3>Self-discovery</h3>
+          <p>Twelve structured assessments — Enneagram, attachment style, strengths, values — that
+          build a portrait the companion then uses to pitch its support to you.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✓</div>
+          <h3>Homework tracker</h3>
+          <p>Practice assigned automatically when you finish a module. Due dates, streaks,
+          repetition counts, and helpfulness and difficulty feedback so you can see what helps.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◔</div>
+          <h3>Progress analytics</h3>
+          <p>Mood and distress trends across thirty days, per-framework completion, practice
+          minutes, therapeutic word count, and session history with before-and-after distress.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── free library ───────────────────────── -->
+  <section class="band" id="library">
+    <div class="band-inner">
+      <p class="kicker">The free library</p>
+      <h2 class="center">Seventeen books you can actually read — and keep.</h2>
+      <p class="body-wide center">
+        The Library tab has a built-in shelf of free, legal material. Four public-domain classics
+        ship <em>inside</em> the app and install with one click. Five World Health Organization
+        practical guides download straight from WHO's own repository. Eight more classics link out
+        to the publisher. Nothing is behind a paywall, nothing is copyrighted material offered
+        without permission, and nothing is uploaded.
+      </p>
+
+      <div class="shelf" role="list">
+
+        <article class="book" role="listitem">
+          <span class="book-badge">Ships with the app</span>
+          <h3>Pragmatism</h3>
+          <p class="book-author">William James</p>
+          <p>Philosophy as a way of settling meaning by what it does in the world — the book that
+          made "pragmatic" a household word.</p>
+          <p class="book-licence">CC0 1.0 · public domain</p>
+        </article>
+
+        <article class="book" role="listitem">
+          <span class="book-badge">Ships with the app</span>
+          <h3>The Varieties of Religious Experience</h3>
+          <p class="book-author">William James</p>
+          <p>James's field study of how people actually experience the sacred — and why the
+          feeling matters more than the doctrine.</p>
+          <p class="book-licence">CC0 1.0 · public domain</p>
+        </article>
+
+        <article class="book" role="listitem">
+          <span class="book-badge">Ships with the app</span>
+          <h3>A Pluralistic Universe</h3>
+          <p class="book-author">William James</p>
+          <p>On reality as many-layered rather than single — a century before the word
+          "multiverse" existed.</p>
+          <p class="book-licence">CC0 1.0 · public domain</p>
+        </article>
+
+        <article class="book" role="listitem">
+          <span class="book-badge">Ships with the app</span>
+          <h3>Meditations</h3>
+          <p class="book-author">Marcus Aurelius</p>
+          <p>The private notebook of a Roman emperor, reminding himself that the difficulty is
+          the practice.</p>
+          <p class="book-licence">CC0 1.0 · public domain</p>
+        </article>
+
+      </div>
+
+      <div class="split" style="margin-top:3rem">
+        <div class="split-item">
+          <h3>From the WHO — download in-app</h3>
+          <p>Doing What Matters in Times of Stress · Problem Management Plus (PM+) · Self-Help Plus
+          (SH+) · Group Interpersonal Therapy for Depression · Group Problem Management Plus
+          (Group PM+). Published under CC BY-NC-SA 3.0 IGO and fetched from WHO's own
+          repository.</p>
+        </div>
+        <div class="split-item">
+          <h3>Also on the shelf</h3>
+          <p>The Hindu Yogi Science of Breath (Ramacharaka) · The Psychology of Man's Possible
+          Evolution (Ouspensky) · Raja Yoga (Vivekananda) · Thought-Forms (Besant &amp;
+          Leadbeater) · The Psychological Types (Jung) · The Story of My Experiments with Truth
+          (Gandhi) · The Story of My Life (Helen Keller) · The Practice of Autosuggestion (Coué).
+          All public domain.</p>
+        </div>
+      </div>
+
+      <figure class="shot">
+        <img src="media/12-free-library.png" alt="The Free Library catalogue inside Stillpoint, showing public-domain books and WHO guides" loading="lazy">
+        <figcaption>Library → <code>⋯</code> → Free Library… — the whole shelf, in the app.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── privacy ───────────────────────── -->
+  <section class="band band-dark" id="privacy">
+    <div class="band-inner">
+      <p class="kicker">Privacy &amp; encryption</p>
+      <h2 class="center">The part that matters most, stated specifically.</h2>
+
+      <div class="split">
+        <div class="split-item">
+          <h3>AES-256-GCM, per file</h3>
+          <p>A 256-bit master key is generated with <code>CryptoKit</code> and stored only in
+          your login Keychain, with <code>WhenUnlockedThisDeviceOnly</code>. It never syncs to
+          iCloud, never lands in a backup, never leaves the Mac.</p>
+        </div>
+        <div class="split-item">
+          <h3>HKDF-SHA256 subkeys</h3>
+          <p>Every file derives its own key, with the file's purpose bound in as Additional
+          Authenticated Data. A journal key cannot decrypt a conversation file even inside the
+          app's own process.</p>
+        </div>
+        <div class="split-item">
+          <h3>Atomic, self-healing writes</h3>
+          <p>Writes land atomically with a last-known-good <code>.bak</code> kept alongside. A
+          container that fails authentication is silently restored instead of handing you a
+          corrupt vault.</p>
+        </div>
+        <div class="split-item">
+          <h3>Passphrase-encrypted backups</h3>
+          <p>Export produces a <code>.spbackup</code> encrypted with PBKDF2-HMAC-SHA256 at 310,000
+          rounds plus AES-256-GCM. Move it to another Mac and unlock it there.</p>
+        </div>
+      </div>
+
+      <div class="promise">
+        <p><strong>No account. No server. No telemetry endpoint.</strong></p>
+        <p>The only outbound links in the entire product are the buttons you press yourself.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── engine ───────────────────────── -->
+  <section class="band">
+    <div class="band-inner">
+      <p class="kicker">Under the hood</p>
+      <h2 class="center">A retrieval engine that runs on your laptop.</h2>
+      <p class="body-wide center">
+        No retrieval service. No embedding API. No per-token bill. The companion answers from
+        your own library and shows you the passage it used.
+      </p>
+      <div class="pipeline">
+        <div class="stage"><span class="num">01</span><h4>Extract</h4><p>Native <code>PDFKit</code>; a dependency-free ZIP/DEFLATE + OPF/NCX/XHTML EPUB parser; text, Markdown, HTML, RTF and DOCX extractors with header and boilerplate stripping.</p></div>
+        <div class="stage"><span class="num">02</span><h4>Chunk</h4><p>Sentence-aware sliding windows via <code>NLTokenizer</code> — roughly 170 words with 35-word overlap, keeping chapter titles and page labels intact.</p></div>
+        <div class="stage"><span class="num">03</span><h4>Embed</h4><p>Apple <code>NLContextualEmbedding</code> and <code>NLEmbedding.sentenceEmbedding</code>, accelerated with <code>vDSP_mmul</code>.</p></div>
+        <div class="stage"><span class="num">04</span><h4>Retrieve</h4><p>Okapi BM25 fused with dense vectors through Reciprocal Rank Fusion, then diversified with Maximal Marginal Relevance.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── screens ───────────────────────── -->
+  <section class="band band-quiet" id="screens">
+    <div class="band-inner">
+      <p class="kicker">The screens</p>
+      <h2 class="center">Every image here is the real app.</h2>
+      <div class="shots">
+        <figure class="shot"><img src="media/02-courses-catalog.png" alt="The Stillpoint courses catalog, listing ten therapeutic frameworks."><figcaption>Courses — ten frameworks, broken into guided modules.</figcaption></figure>
+        <figure class="shot"><img src="media/04-therapeutic-companion.png" alt="The Stillpoint therapeutic companion chat, showing a grounded reply."><figcaption>Companion — answers that cite the passage they came from.</figcaption></figure>
+        <figure class="shot"><img src="media/05-encrypted-journal.png" alt="The Stillpoint encrypted journal with a rich-text entry."><figcaption>Journal — rich text, mood, somatic tags, encrypted at rest.</figcaption></figure>
+        <figure class="shot"><img src="media/03-book-reader.png" alt="The Stillpoint book reader with semantic highlights and notes."><figcaption>Reader — chapter by chapter, with highlights and notes.</figcaption></figure>
+        <figure class="shot"><img src="media/06-writing-studio.png" alt="The Stillpoint guided writing studio with prompts."><figcaption>Writing studio — guided prompts with pacing checks.</figcaption></figure>
+        <figure class="shot"><img src="media/10-progress-analytics.png" alt="Stillpoint progress analytics with mood and distress charts."><figcaption>Progress — mood, distress and practice over time.</figcaption></figure>
+        <figure class="shot"><img src="media/12-free-library.png" alt="The Stillpoint Free Library catalogue, listing public-domain books and WHO guides."><figcaption>Free library — 17 public-domain and openly-licensed titles.</figcaption></figure>
+        <figure class="shot"><img src="media/09-knowledge-library.png" alt="The Stillpoint knowledge library, listing indexed books."><figcaption>Library — your own books, extracted and embedded locally.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── build ───────────────────────── -->
+  <section class="band band-dark" id="build">
+    <div class="band-inner">
+      <p class="kicker">Build it yourself</p>
+      <h2 class="center">A Swift package, not a binary blob.</h2>
+      <p class="body-wide center">
+        Clone it, build it in about a minute, read every line of it. MIT licensed, so you can
+        fork it, audit it, or make it yours.
+      </p>
+      <pre class="code"><code>git clone https://github.com/TheSolAI/headhelp-stillpoint.git
+cd headhelp-stillpoint
+
+swift test                 # 13 tests, ~2 seconds
+./Scripts/build-app.sh     # builds build/Stillpoint.app
+open build/Stillpoint.app</code></pre>
+      <div class="hero-actions center-actions">
+        <a class="btn btn-primary" href="https://github.com/TheSolAI/headhelp-stillpoint">Read the source</a>
+        <a class="btn btn-ghost" href="https://github.com/TheSolAI/headhelp-stillpoint/issues/new">Report a bug</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── faq ───────────────────────── -->
+  <section class="band band-quiet">
+    <div class="band-inner narrow">
+      <p class="kicker">Questions</p>
+      <h2 class="center">The ones people actually ask.</h2>
+
+      <details><summary>Does it need an internet connection?</summary>
+        <p>No. Every feature — courses, journal, writing, the reader, the companion and the
+        retrieval engine — runs entirely on your Mac. The only thing that reaches the network is
+        the optional MiniMax cloud mode, which you have to switch on yourself.</p></details>
+
+      <details><summary>What does the AI run on?</summary>
+        <p>Apple Intelligence, through <code>FoundationModels.SystemLanguageModel</code>, on
+        Apple Silicon. You need macOS 26 or later and Apple Intelligence enabled. If you prefer a
+        larger model, the optional MiniMax mode is there, with its key kept in the Keychain and
+        explicit consent required.</p></details>
+
+      <details><summary>Does it ship with any books?</summary>
+        <p>Some, and they are free to keep. The <strong>Free Library</strong> in the Library tab
+        ships with four public-domain classics (Pragmatism and two other William James titles,
+        plus Marcus Aurelius's <em>Meditations</em> — all CC0, all in the app), and can fetch five
+        openly-licensed WHO practical guides on demand. Your own books are added the same way:
+        point Stillpoint at a folder, or add files one at a time, and they are extracted, chunked
+        and embedded locally.</p></details>
+
+      <details><summary>Can I move to another Mac?</summary>
+        <p>Yes. Settings → Encryption &amp; Vault exports a passphrase-encrypted
+        <code>.spbackup</code>. Unlock it on the other machine and your vault comes with you.</p></details>
+
+      <details><summary>Is this a substitute for therapy?</summary>
+        <p>No, and it is not meant to be. Stillpoint is a self-reflection and psychoeducation
+        tool. It does not diagnose and it does not replace care from a qualified clinician. It
+        does run deterministic crisis detection and surface regional crisis resources.</p></details>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── support ───────────────────────── -->
+  <section class="band band-quiet" id="support">
+    <div class="band-inner narrow center">
+      <p class="kicker">Support the project</p>
+      <h2>Stillpoint is free, and it stays that way.</h2>
+      <p class="body-wide">
+        It is MIT-licensed and free to download, so the only thing keeping it alive is people
+        choosing to chip in. If it has been useful to you, a coffee-sized Monzo donation goes
+        straight back into the next release — more instruments, better exports, a signed build.
+      </p>
+      <div class="hero-actions center-actions">
+        <a class="btn btn-primary" href="https://monzo.me/annemarielee">Donate with Monzo</a>
+        <a class="btn btn-ghost" href="https://github.com/TheSolAI/headhelp-stillpoint">Read the source</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────── contact ───────────────────────── -->
+  <section class="band" id="contact">
+    <div class="band-inner narrow center">
+      <p class="kicker">Get in touch</p>
+      <h2>Questions, bug reports, or a feature you want?</h2>
+      <p class="body-wide">
+        The fastest route to a bug fix is a GitHub issue — it carries the app version, the
+        platform and the steps to reproduce. For anything else, email is best.
+      </p>
+      <div class="hero-actions center-actions">
+        <a class="btn btn-primary" href="mailto:amrree@icloud.com">amrree@icloud.com</a>
+        <a class="btn btn-ghost" href="https://github.com/TheSolAI/headhelp-stillpoint/issues/new">Open an issue</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <p><strong>Stillpoint</strong> — a native macOS personal mental health &amp; therapeutic workbook studio.</p>
+    <p class="dim">Stillpoint is not a medical device. It does not diagnose and does not replace
+    care from a qualified clinician. If you are in crisis, please contact your local emergency
+    number or a crisis line.</p>
+    <p class="links">
+      <a href="https://github.com/TheSolAI/headhelp-stillpoint">Source</a> ·
+      <a href="https://github.com/TheSolAI/headhelp-stillpoint/issues">Issues</a> ·
+      <a href="https://monzo.me/annemarielee">Donate</a> ·
+      <a href="https://github.com/TheSolAI">More projects</a> ·
+      <a href="mailto:amrree@icloud.com">Email</a>
+    </p>
+    <p class="dim">MIT licensed · Copyright © 2026 Annemarie Lee</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,68 @@
+name: Deploy showcase site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "screenshots/**"
+      - "docs/stillpoint-promo.mp4"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Assemble the site
+        run: |
+          mkdir -p _site/media
+          cp site/index.html _site/index.html
+          cp site/style.css _site/style.css
+          cp screenshots/*.png _site/media/
+          cp docs/stillpoint-promo.mp4 _site/media/ 2>/dev/null || echo "no promo video yet"
+          cp docs/stillpoint-promo-poster.png _site/media/poster.png 2>/dev/null || true
+          cp Resources/AppIcon.icns _site/media/icon.icns 2>/dev/null || true
+
+      # The runner is Linux, so `sips` is not available — ImageMagick is.
+      - name: Convert the app icon to PNG
+        run: |
+          if [ -f _site/media/icon.icns ]; then
+            convert _site/media/icon.icns -resize 512x512 _site/media/icon.png || \
+              echo "icon conversion skipped"
+            rm -f _site/media/icon.icns
+          fi
+
+      - name: Build the social card
+        run: |
+          if [ -f _site/media/01-today-dashboard.png ]; then
+            convert _site/media/01-today-dashboard.png -resize 1200x1200 \
+              -gravity north -crop 1200x630+0+0 +repage _site/media/og-card.png || \
+              echo "og card skipped"
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
