@@ -57,6 +57,22 @@ use the crisis contacts in **Settings → About Stillpoint**.
 
 ## 2. Installing it
 
+### Getting the app
+
+There are three ways to get Stillpoint, and all three give you the same thing:
+
+| | |
+|---|---|
+| **Buy the bundle — £5, pay what you want** | [amrree.gumroad.com/l/stillpoint](https://amrree.gumroad.com/l/stillpoint) — `Stillpoint-1.0.0.zip` with the built app, the full source and this guide. |
+| **Download from GitHub** | [github.com/TheSolAI/headhelp-stillpoint/releases/tag/v1.0.0](https://github.com/TheSolAI/headhelp-stillpoint/releases/tag/v1.0.0) — the same archive, free. |
+| **Build it yourself** | MIT-licensed source, below. |
+
+The app is ad-hoc signed rather than notarised, so the first launch needs one extra click:
+right-click `Stillpoint.app` and choose **Open**. After that it opens normally every time.
+
+The source is MIT-licensed either way — paying for the bundle buys you a convenience, not a
+restriction.
+
 ### Building from source
 
 Stillpoint is a Swift package. You need macOS 26 or later, Xcode 27 or the Swift 6.2 toolchain,
