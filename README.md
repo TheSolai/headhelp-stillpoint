@@ -27,6 +27,8 @@ books on your own hardware**. Nothing is uploaded. There is no account. There is
 
 **£5** — the built app, in one download: [amrree.gumroad.com/l/stillpoint](https://amrree.gumroad.com/l/stillpoint)
 
+[Store page](https://thesolai.github.io/store/stillpoint/) · [See it running](https://thesolai.github.io/headhelp-stillpoint/)
+
 The download is `Stillpoint-1.0.0.zip`: the built app, the complete source, and a
 `START-HERE.md`. The build is ad-hoc signed rather than notarised, so the first launch needs one
 extra click — **right-click `Stillpoint.app` → Open → Open**.
