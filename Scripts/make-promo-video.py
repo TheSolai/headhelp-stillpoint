@@ -208,7 +208,7 @@ def outro_card() -> Image.Image:
     centred(draw, "Free.  Private.  Yours.", 452, font(REGULAR_FONT, 52), TEAL_LITE)
 
     rows = [
-        ("GET IT", "£5 on Gumroad  ·  pay what you want"),
+        ("GET IT", "£5 on Gumroad  ·  the source is public"),
         ("READ IT", "github.com/TheSolAI/headhelp-stillpoint  ·  MIT"),
         ("SUPPORT IT", "monzo.me/annemarielee"),
     ]

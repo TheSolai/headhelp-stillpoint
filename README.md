@@ -25,13 +25,16 @@ books on your own hardware**. Nothing is uploaded. There is no account. There is
 
 ## Get it
 
-**£5 on Gumroad, pay what you want** — [amrree.gumroad.com/l/stillpoint](https://amrree.gumroad.com/l/stillpoint)
+**£5** — the built app, in one download: [amrree.gumroad.com/l/stillpoint](https://amrree.gumroad.com/l/stillpoint)
 
 The download is `Stillpoint-1.0.0.zip`: the built app, the complete source, and a
 `START-HERE.md`. The build is ad-hoc signed rather than notarised, so the first launch needs one
 extra click — **right-click `Stillpoint.app` → Open → Open**.
 
-Prefer to build it yourself? The source is right here, MIT-licensed, and
+The source is **MIT licensed and free on GitHub**, and the download carries it.
+£5 buys the built app, an install that puts it where you want it, and an email
+address when it breaks — not access to the code. If you would rather build it
+yourself, the source is right here, MIT-licensed, and
 [builds in about a minute](#build-it-yourself). You do not need to buy anything.
 
 ---

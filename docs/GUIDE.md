@@ -63,7 +63,7 @@ There are three ways to get Stillpoint, and all three give you the same thing:
 
 | | |
 |---|---|
-| **Buy the bundle — £5, pay what you want** | [amrree.gumroad.com/l/stillpoint](https://amrree.gumroad.com/l/stillpoint) — `Stillpoint-1.0.0.zip` with the built app, the full source and this guide. |
+| **Buy the bundle — £5** | [amrree.gumroad.com/l/stillpoint](https://amrree.gumroad.com/l/stillpoint) — `Stillpoint-1.0.0.zip` with the built app, the full source and this guide. |
 | **Download from GitHub** | [github.com/TheSolAI/headhelp-stillpoint/releases/tag/v1.0.0](https://github.com/TheSolAI/headhelp-stillpoint/releases/tag/v1.0.0) — the same archive, free. |
 | **Build it yourself** | MIT-licensed source, below. |
 
