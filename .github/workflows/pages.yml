@@ -31,28 +31,15 @@ jobs:
           mkdir -p _site/media
           cp site/index.html _site/index.html
           cp site/style.css _site/style.css
+          # The social card and the favicon are built on the Mac and committed.
+          # The Linux runner has no ImageMagick, so `convert` is not available
+          # there and the card was silently never built.
+          cp site/og-card.png _site/
+          cp site/icon.png _site/
           cp screenshots/*.png _site/media/
           cp docs/stillpoint-promo.mp4 _site/media/ 2>/dev/null || echo "no promo video yet"
           cp docs/stillpoint-promo-poster.png _site/media/poster.png 2>/dev/null || true
           cp docs/stillpoint-demo.gif _site/media/ 2>/dev/null || echo "no animated loop yet"
-          cp Resources/AppIcon.icns _site/media/icon.icns 2>/dev/null || true
-
-      # The runner is Linux, so `sips` is not available — ImageMagick is.
-      - name: Convert the app icon to PNG
-        run: |
-          if [ -f _site/media/icon.icns ]; then
-            convert _site/media/icon.icns -resize 512x512 _site/media/icon.png || \
-              echo "icon conversion skipped"
-            rm -f _site/media/icon.icns
-          fi
-
-      - name: Build the social card
-        run: |
-          if [ -f _site/media/01-today-dashboard.png ]; then
-            convert _site/media/01-today-dashboard.png -resize 1200x1200 \
-              -gravity north -crop 1200x630+0+0 +repage _site/media/og-card.png || \
-              echo "og card skipped"
-          fi
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
