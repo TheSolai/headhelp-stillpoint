@@ -33,9 +33,8 @@ The download is `Stillpoint-1.0.0.zip`: the built app, the complete source, and 
 `START-HERE.md`. The build is ad-hoc signed rather than notarised, so the first launch needs one
 extra click — **right-click `Stillpoint.app` → Open → Open**.
 
-The source is **MIT licensed and free on GitHub**, and the download carries it.
-£5 buys the built app, an install that puts it where you want it, and an email
-address when it breaks — not access to the code. If you would rather build it
+The source is **MIT licensed and free on GitHub**, where it stays.
+£5 buys the built app, an install that puts it where you want it, and every future update — not access to the code. If you would rather build it
 yourself, the source is right here, MIT-licensed, and
 [builds in about a minute](#build-it-yourself). You do not need to buy anything.
 
@@ -305,7 +304,7 @@ Copyright © 2026 Annemarie Lee.
 
 ## Support the project
 
-Stillpoint is free to download and MIT-licensed, so the only thing keeping it alive is people
+Stillpoint is MIT-licensed and the source is free, so the only thing keeping the app alive is people
 choosing to chip in. If it has been useful to you:
 
 **[Donate with Monzo →](https://monzo.me/annemarielee)**
