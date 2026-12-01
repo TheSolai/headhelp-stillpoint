@@ -217,6 +217,14 @@ code {
 }
 .video-frame video { width: 100%; display: block; }
 
+/* The animated loop, for people who would rather not press play. */
+.loop-frame { margin-top: 26px; }
+.loop-frame img { width: 100%; display: block; }
+.loop-caption {
+  max-width: 62ch; margin: 18px auto 0;
+  font-size: .95rem; color: var(--text-dim); line-height: 1.6;
+}
+
 /* ── feature grid ───────────────────────────────────────────── */
 
 .grid {
